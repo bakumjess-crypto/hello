@@ -1,2 +1,2 @@
-# hello
-my first repository
+my name is jessica bakum
+i am a girl
